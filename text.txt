@@ -1,0 +1,17 @@
+.testimonial-title
+Highly Professional
+Happy With Results
+
+.testimonial-description
+ “I am thrilled to express my almost satisfaction with the services provided by Jon Stark. Working with him has been as absolute game changer for my business.”
+ “If you're looking for a freelancer that truly understands your vision, Jon stark is the one! They've not only meet our expectations but exceeded them in every project. We give a big thumbs up!”
+
+.testimonial-name
+Robert Alikson
+John Reynolds
+Ronald Benson
+Emily Davis
+
+.testimonial-country
+(USA)
+(FRANCE)

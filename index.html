@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="John Mesa — freelance web designer and developer portfolio." />
+
+    <!--=============== REMIXICON ===============-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!--=============== SWIPER CSS ===============-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Portfolio website john mesa</title>
+  </head>
+  <body>
+    <!--=============== MAIN ===============-->
+    <main class="main">
+      <div class="main-bg"></div>
+
+      <div class="container">
+        <!--=============== HEADER ===============-->
+        <header class="header" id="header">
+          <nav class="nav">
+            <a href="#home" class="nav__logo">
+              <span class="nav__logo-mark">J</span>
+              <span>John<b>.</b></span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+              <ul class="nav__list">
+                <li><a href="#home" class="nav__link active-link">Home</a></li>
+                <li><a href="#services" class="nav__link">Services</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+                <li><a href="#resume" class="nav__link">Resume</a></li>
+                <li><a href="#pricing" class="nav__link">Pricing</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+              </ul>
+
+              <button class="nav__close" id="nav-close" aria-label="Close menu">
+                <i class="ri-close-large-line"></i>
+              </button>
+            </div>
+
+            <div class="nav__actions">
+              <button class="nav__theme" id="theme-button" aria-label="Toggle theme">
+                <i class="ri-sun-line"></i>
+              </button>
+              <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">
+                <i class="ri-menu-4-line"></i>
+              </button>
+            </div>
+          </nav>
+        </header>
+
+        <!--=============== HOME ===============-->
+        <section class="home section" id="home">
+          <div class="home__container grid">
+            <div class="home__data">
+              <span class="home__greeting">
+                <span class="home__dot"></span> Available for freelance work
+              </span>
+              <h1 class="home__title">
+                Hi, I'm <span class="gradient-text">John Mesa</span>
+              </h1>
+              <h3 class="home__subtitle">Web Designer &amp; Developer</h3>
+              <p class="home__description">
+                I craft clean, fast and conversion‑focused websites for brands and
+                businesses. From the first sketch to launch day, I turn ideas into
+                digital experiences people love to use.
+              </p>
+
+              <div class="home__buttons">
+                <a href="#contact" class="button">
+                  Hire Me <i class="ri-arrow-right-up-line"></i>
+                </a>
+                <a href="#portfolio" class="button button--ghost">
+                  View Work
+                </a>
+              </div>
+
+              <ul class="home__social">
+                <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a></li>
+                <li><a href="https://dribbble.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="Dribbble"><i class="ri-dribbble-line"></i></a></li>
+                <li><a href="https://www.behance.net/" target="_blank" rel="noopener" class="home__social-link" aria-label="Behance"><i class="ri-behance-line"></i></a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="GitHub"><i class="ri-github-line"></i></a></li>
+              </ul>
+            </div>
+
+            <div class="home__image">
+              <div class="home__blob"></div>
+              <img src="assets/img/profile.png" alt="John Mesa" class="home__img" />
+              <img src="assets/img/photoroom1.png" alt="" class="home__shape home__shape-1" />
+              <img src="assets/img/photoroom2.png" alt="" class="home__shape home__shape-2" />
+
+              <div class="home__badge home__badge-1">
+                <i class="ri-star-smile-line"></i>
+                <div>
+                  <b>4.9/5</b>
+                  <span>Client rating</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="home__stats grid">
+            <div class="home__stat">
+              <h2 class="home__stat-number"><span class="counter" data-target="8">0</span>+</h2>
+              <p>Years of experience</p>
+            </div>
+            <div class="home__stat">
+              <h2 class="home__stat-number"><span class="counter" data-target="150">0</span>+</h2>
+              <p>Projects completed</p>
+            </div>
+            <div class="home__stat">
+              <h2 class="home__stat-number"><span class="counter" data-target="90">0</span>+</h2>
+              <p>Happy clients</p>
+            </div>
+            <div class="home__stat">
+              <h2 class="home__stat-number"><span class="counter" data-target="12">0</span></h2>
+              <p>Design awards</p>
+            </div>
+          </div>
+        </section>
+
+        <!--=============== SERVICES ===============-->
+        <section class="services section" id="services">
+          <span class="section__subtitle">What I do</span>
+          <h2 class="section__title">My <span class="gradient-text">Services</span></h2>
+
+          <div class="services__container grid">
+            <article class="services__card">
+              <img src="assets/img/servicesHover.png" alt="" class="services__hover" />
+              <div class="services__icon">
+                <img src="assets/img/webServ1.svg" alt="" />
+              </div>
+              <h3 class="services__title">Web Development</h3>
+              <p class="services__description">
+                Responsive, accessible and lightning‑fast websites built with modern
+                HTML, CSS and JavaScript or your favourite CMS.
+              </p>
+              <a href="#contact" class="services__link">Get started <i class="ri-arrow-right-line"></i></a>
+            </article>
+
+            <article class="services__card">
+              <img src="assets/img/servicesHover.png" alt="" class="services__hover" />
+              <div class="services__icon">
+                <img src="assets/img/webServ2.svg" alt="" />
+              </div>
+              <h3 class="services__title">UI / UX Design</h3>
+              <p class="services__description">
+                User‑centred interfaces designed in Figma — wireframes, prototypes
+                and polished design systems that scale.
+              </p>
+              <a href="#contact" class="services__link">Get started <i class="ri-arrow-right-line"></i></a>
+            </article>
+
+            <article class="services__card">
+              <img src="assets/img/servicesHover.png" alt="" class="services__hover" />
+              <div class="services__icon">
+                <img src="assets/img/webServ3.svg" alt="" />
+              </div>
+              <h3 class="services__title">E‑commerce</h3>
+              <p class="services__description">
+                Online stores on Shopify and WordPress that look great, load fast
+                and turn visitors into customers.
+              </p>
+              <a href="#contact" class="services__link">Get started <i class="ri-arrow-right-line"></i></a>
+            </article>
+          </div>
+        </section>
+
+        <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+          <div class="about__container grid">
+            <div class="about__image">
+              <img src="assets/img/about.jpg" alt="John at work" class="about__img" />
+              <div class="about__experience">
+                <h2>8+</h2>
+                <p>Years of<br />experience</p>
+              </div>
+            </div>
+
+            <div class="about__data">
+              <span class="section__subtitle">About me</span>
+              <h2 class="section__title about__title">
+                Designing with purpose, <span class="gradient-text">building with care</span>
+              </h2>
+              <p class="about__description">
+                I'm John, a freelance web designer and developer based in New York.
+                For more than eight years I've helped startups, agencies and small
+                businesses launch websites that are beautiful, practical and easy to
+                manage. I care about the details: typography, performance and the
+                little interactions that make a site feel alive.
+              </p>
+
+              <h3 class="about__subtitle">My toolbox</h3>
+              <div class="about__tools">
+                <div class="about__tool"><img src="assets/img/figma.png" alt="" /><span>Figma</span></div>
+                <div class="about__tool"><img src="assets/img/photoshop.png" alt="" /><span>Photoshop</span></div>
+                <div class="about__tool"><img src="assets/img/afterEffect.png" alt="" /><span>After Effects</span></div>
+                <div class="about__tool"><img src="assets/img/dimond.png" alt="" /><span>Sketch</span></div>
+                <div class="about__tool"><img src="assets/img/wordpress.png" alt="" /><span>WordPress</span></div>
+                <div class="about__tool"><img src="assets/img/elementor.png" alt="" /><span>Elementor</span></div>
+                <div class="about__tool"><img src="assets/img/shopify.png" alt="" /><span>Shopify</span></div>
+                <div class="about__tool"><img src="assets/img/squarespace.png" alt="" /><span>Squarespace</span></div>
+              </div>
+
+              <h3 class="about__subtitle">When I'm not designing</h3>
+              <div class="about__hobbies">
+                <div class="about__hobby"><img src="assets/img/music.svg" alt="" /><span>Music</span></div>
+                <div class="about__hobby"><img src="assets/img/gaming.svg" alt="" /><span>Gaming</span></div>
+                <div class="about__hobby"><img src="assets/img/camping.svg" alt="" /><span>Camping</span></div>
+                <div class="about__hobby"><img src="assets/img/soccer.svg" alt="" /><span>Soccer</span></div>
+              </div>
+
+              <a href="#contact" class="button">Let's Talk <i class="ri-chat-3-line"></i></a>
+            </div>
+          </div>
+        </section>
+
+        <!--=============== PORTFOLIO ===============-->
+        <section class="portfolio section" id="portfolio">
+          <span class="section__subtitle">Recent work</span>
+          <h2 class="section__title">My <span class="gradient-text">Portfolio</span></h2>
+
+          <div class="portfolio__container grid">
+            <article class="portfolio__card">
+              <div class="portfolio__media">
+                <img src="assets/img/portfolio1.jpg" alt="Agency website" class="portfolio__img" />
+              </div>
+              <div class="portfolio__data">
+                <span class="portfolio__category">Web Design</span>
+                <h3 class="portfolio__title">Creative Agency Website</h3>
+                <a href="#" class="portfolio__button" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="portfolio__card">
+              <div class="portfolio__media">
+                <video src="assets/img/video1.mp4" class="portfolio__img" muted loop playsinline poster="assets/img/portfolio2.jpg"></video>
+                <span class="portfolio__play"><i class="ri-play-fill"></i></span>
+              </div>
+              <div class="portfolio__data">
+                <span class="portfolio__category">Motion &amp; UI</span>
+                <h3 class="portfolio__title">Product Launch Landing</h3>
+                <a href="#" class="portfolio__button" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="portfolio__card">
+              <div class="portfolio__media">
+                <video src="assets/img/video2.mp4" class="portfolio__img" muted loop playsinline poster="assets/img/portfolio3.jpg"></video>
+                <span class="portfolio__play"><i class="ri-play-fill"></i></span>
+              </div>
+              <div class="portfolio__data">
+                <span class="portfolio__category">E‑commerce</span>
+                <h3 class="portfolio__title">Fashion Shopify Store</h3>
+                <a href="#" class="portfolio__button" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="portfolio__card">
+              <div class="portfolio__media">
+                <img src="assets/img/portfolio4.jpg" alt="Mobile app UI" class="portfolio__img" />
+              </div>
+              <div class="portfolio__data">
+                <span class="portfolio__category">UI / UX</span>
+                <h3 class="portfolio__title">Fitness App Dashboard</h3>
+                <a href="#" class="portfolio__button" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!--=============== TESTIMONIALS ===============-->
+        <section class="testimonials section" id="testimonials">
+          <span class="section__subtitle">Client feedback</span>
+          <div class="testimonials__header">
+            <h2 class="section__title">What clients <span class="gradient-text">say</span></h2>
+
+            <div class="testimonials__nav">
+              <button class="testimonials__arrow testimonials__prev" aria-label="Previous testimonial">
+                <img src="assets/img/left-arrow.svg" alt="" />
+              </button>
+              <button class="testimonials__arrow testimonials__next" aria-label="Next testimonial">
+                <img src="assets/img/right-arrow.svg" alt="" />
+              </button>
+            </div>
+          </div>
+
+          <div class="testimonials__swiper swiper">
+            <div class="swiper-wrapper">
+              <article class="testimonials__card swiper-slide">
+                <i class="ri-double-quotes-l testimonials__quote"></i>
+                <div class="testimonials__rating">
+                  <img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" />
+                </div>
+                <h3 class="testimonials__title">Highly Professional</h3>
+                <p class="testimonials__description">
+                  “I am thrilled to express my utmost satisfaction with the services
+                  provided by John Mesa. Working with him has been an absolute game
+                  changer for my business.”
+                </p>
+                <div class="testimonials__client">
+                  <img src="assets/img/client-img1.jpg" alt="Robert Alikson" class="testimonials__img" />
+                  <div>
+                    <h4 class="testimonials__name">Robert Alikson</h4>
+                    <span class="testimonials__country">(USA)</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonials__card swiper-slide">
+                <i class="ri-double-quotes-l testimonials__quote"></i>
+                <div class="testimonials__rating">
+                  <img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" />
+                </div>
+                <h3 class="testimonials__title">Happy With Results</h3>
+                <p class="testimonials__description">
+                  “If you're looking for a freelancer that truly understands your
+                  vision, John is the one! He not only met our expectations but
+                  exceeded them in every project. We give a big thumbs up!”
+                </p>
+                <div class="testimonials__client">
+                  <img src="assets/img/client-img2.jpg" alt="John Reynolds" class="testimonials__img" />
+                  <div>
+                    <h4 class="testimonials__name">John Reynolds</h4>
+                    <span class="testimonials__country">(FRANCE)</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonials__card swiper-slide">
+                <i class="ri-double-quotes-l testimonials__quote"></i>
+                <div class="testimonials__rating">
+                  <img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" />
+                </div>
+                <h3 class="testimonials__title">Highly Professional</h3>
+                <p class="testimonials__description">
+                  “I am thrilled to express my utmost satisfaction with the services
+                  provided by John Mesa. Working with him has been an absolute game
+                  changer for my business.”
+                </p>
+                <div class="testimonials__client">
+                  <img src="assets/img/client-img3.jpg" alt="Ronald Benson" class="testimonials__img" />
+                  <div>
+                    <h4 class="testimonials__name">Ronald Benson</h4>
+                    <span class="testimonials__country">(USA)</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonials__card swiper-slide">
+                <i class="ri-double-quotes-l testimonials__quote"></i>
+                <div class="testimonials__rating">
+                  <img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" /><img src="assets/img/ratingStar.svg" alt="" />
+                </div>
+                <h3 class="testimonials__title">Happy With Results</h3>
+                <p class="testimonials__description">
+                  “If you're looking for a freelancer that truly understands your
+                  vision, John is the one! He not only met our expectations but
+                  exceeded them in every project. We give a big thumbs up!”
+                </p>
+                <div class="testimonials__client">
+                  <img src="assets/img/client-img4.jpg" alt="Emily Davis" class="testimonials__img" />
+                  <div>
+                    <h4 class="testimonials__name">Emily Davis</h4>
+                    <span class="testimonials__country">(FRANCE)</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
+
+        <!--=============== RESUME ===============-->
+        <section class="resume section" id="resume">
+          <span class="section__subtitle">My journey</span>
+          <h2 class="section__title">Work <span class="gradient-text">Experience</span></h2>
+
+          <div class="resume__container">
+            <div class="resume__item accordion-open">
+              <button class="resume__header">
+                <div class="resume__icon"><img src="assets/img/exp1.svg" alt="" /></div>
+                <div class="resume__info">
+                  <h3 class="resume__title">Senior Web Designer</h3>
+                  <span class="resume__company">Pixel Forge Studio · 2021 – Present</span>
+                </div>
+                <img src="assets/img/chevron-up.svg" alt="" class="resume__chevron" />
+              </button>
+              <div class="resume__content">
+                <p class="resume__description">
+                  Lead designer for client websites across hospitality, SaaS and retail.
+                  Built a reusable Figma design system that cut delivery time by 40%
+                  and mentored a team of four junior designers.
+                </p>
+              </div>
+            </div>
+
+            <div class="resume__item">
+              <button class="resume__header">
+                <div class="resume__icon"><img src="assets/img/exp2.svg" alt="" /></div>
+                <div class="resume__info">
+                  <h3 class="resume__title">Front‑end Developer</h3>
+                  <span class="resume__company">BrightWave Digital · 2018 – 2021</span>
+                </div>
+                <img src="assets/img/chevron-up.svg" alt="" class="resume__chevron" />
+              </button>
+              <div class="resume__content">
+                <p class="resume__description">
+                  Developed responsive WordPress and Shopify themes for 60+ clients,
+                  improved average Lighthouse scores to 95+ and introduced a component
+                  workflow for faster builds.
+                </p>
+              </div>
+            </div>
+
+            <div class="resume__item">
+              <button class="resume__header">
+                <div class="resume__icon"><img src="assets/img/exp3.svg" alt="" /></div>
+                <div class="resume__info">
+                  <h3 class="resume__title">Junior UI Designer</h3>
+                  <span class="resume__company">Creative Hub · 2016 – 2018</span>
+                </div>
+                <img src="assets/img/chevron-up.svg" alt="" class="resume__chevron" />
+              </button>
+              <div class="resume__content">
+                <p class="resume__description">
+                  Designed landing pages, banners and email templates. Learned the craft
+                  of user research, prototyping and handing off pixel‑perfect designs
+                  to developers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!--=============== PRICING ===============-->
+        <section class="pricing section" id="pricing">
+          <span class="section__subtitle">Pricing plans</span>
+          <h2 class="section__title">Simple, <span class="gradient-text">honest pricing</span></h2>
+
+          <div class="pricing__container grid">
+            <article class="pricing__card">
+              <h3 class="pricing__name">Basic</h3>
+              <p class="pricing__info">Perfect for personal sites and small portfolios.</p>
+              <h2 class="pricing__price">$499<span>/project</span></h2>
+              <ul class="pricing__list">
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Up to 3 pages</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Responsive design</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Contact form</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> 1 revision round</li>
+              </ul>
+              <button class="button button--ghost pricing__button" data-plan="Basic" data-price="$499">Choose Plan</button>
+            </article>
+
+            <article class="pricing__card pricing__card--featured">
+              <span class="pricing__tag"><img src="assets/img/pricingSvg.svg" alt="" /> Most popular</span>
+              <h3 class="pricing__name">Standard</h3>
+              <p class="pricing__info">Ideal for growing businesses and startups.</p>
+              <h2 class="pricing__price">$1,299<span>/project</span></h2>
+              <ul class="pricing__list">
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Up to 8 pages</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Custom UI design</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> CMS integration</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Basic SEO setup</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> 3 revision rounds</li>
+              </ul>
+              <button class="button pricing__button" data-plan="Standard" data-price="$1,299">Choose Plan</button>
+            </article>
+
+            <article class="pricing__card">
+              <h3 class="pricing__name">Premium</h3>
+              <p class="pricing__info">Full‑scale websites and online stores.</p>
+              <h2 class="pricing__price">$2,499<span>/project</span></h2>
+              <ul class="pricing__list">
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Unlimited pages</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> E‑commerce store</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Animations &amp; motion</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> Advanced SEO</li>
+                <li><img src="assets/img/check-icon-dark.svg" alt="" class="pricing__check" /> 3 months support</li>
+              </ul>
+              <button class="button button--ghost pricing__button" data-plan="Premium" data-price="$2,499">Choose Plan</button>
+            </article>
+          </div>
+        </section>
+
+        <!--=============== CONTACT ===============-->
+        <section class="contact section" id="contact">
+          <span class="section__subtitle">Get in touch</span>
+          <h2 class="section__title">Let's work <span class="gradient-text">together</span></h2>
+
+          <div class="contact__container grid">
+            <div class="contact__info">
+              <div class="contact__card">
+                <i class="ri-mail-line"></i>
+                <div>
+                  <h3>Email</h3>
+                  <a href="mailto:hello@johnmesa.com">hello@johnmesa.com</a>
+                </div>
+              </div>
+              <div class="contact__card">
+                <i class="ri-phone-line"></i>
+                <div>
+                  <h3>Phone</h3>
+                  <a href="tel:+15551234567">+1 (555) 123‑4567</a>
+                </div>
+              </div>
+              <div class="contact__card">
+                <i class="ri-map-pin-line"></i>
+                <div>
+                  <h3>Location</h3>
+                  <span>New York, USA</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact__form" id="contact-form" novalidate>
+              <div class="contact__group">
+                <input type="text" name="name" class="contact__input" placeholder="Your name" required />
+                <input type="email" name="email" class="contact__input" placeholder="Your email" required />
+              </div>
+              <input type="text" name="subject" class="contact__input" placeholder="Subject" />
+              <textarea name="message" class="contact__input contact__textarea" placeholder="Tell me about your project" required></textarea>
+              <p class="contact__message" id="contact-message" role="status"></p>
+              <button type="submit" class="button">Send Message <i class="ri-send-plane-line"></i></button>
+            </form>
+          </div>
+        </section>
+
+        <!--=============== FOOTER ===============-->
+        <footer class="footer">
+          <div class="footer__container">
+            <a href="#home" class="nav__logo">
+              <span class="nav__logo-mark">J</span>
+              <span>John<b>.</b></span>
+            </a>
+            <ul class="footer__links">
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p class="footer__copy">&copy; <span id="year"></span> John Mesa. All rights reserved.</p>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!--=============== SCROLL UP ===============-->
+    <a href="#home" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!--=============== PRICING MODAL ===============-->
+    <div class="modal" id="pricing-modal" aria-hidden="true">
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal__close" id="modal-close" aria-label="Close"><i class="ri-close-line"></i></button>
+        <div class="modal__icon"><i class="ri-checkbox-circle-line"></i></div>
+        <h3 class="modal__title" id="modal-title">Great choice!</h3>
+        <p class="modal__description">
+          You selected the <b id="modal-plan">Standard</b> plan
+          (<span id="modal-price">$1,299</span>). Send me a quick message and I'll get
+          back to you within 24 hours.
+        </p>
+        <a href="#contact" class="button modal__button" id="modal-contact">Continue to contact</a>
+      </div>
+    </div>
+
+    <!--=============== SCROLL REVEAL ===============-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
